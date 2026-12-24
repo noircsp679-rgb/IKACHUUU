@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Ikachuuunyaa Ndutt</title>
+  <!-- Menghubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <!-- 1 Foto Utama (Foto Bersama) -->
+    <div class="photo-frame">
+      <img src="THIKA5.jpeg" alt="FOTO IMUT" />
+    </div>
+
+    <h1>Maafffkann Nduttt Yahhh Pwisss</h1>
+
+    <p class="message">
+      HAII DEDENYAA ACHUUUU, cenangkaaa nduttt buatkann beginiiii?, happyy tidaaa ndutt buatkannn beginiiii?, hayuss happyy dongg
+      effortt niee ndutt buatkann dicelahh' tugass ndutt yanggg banyakk khususs dedee, hmm kembayii kemacayahh kitaaa hmm nduttt beyucahaa
+      biarr boyehh pujukk dedeee, boyehhh buuattt moodd dedee naikkk, nduttt beyucahaaa cujaa biarr cayanggg happyy camaa nduttt, jangann nangiss' yahh
+      ndutt tamauu dedee cedihh' teyusss, pleaseee yahhh?, owhhh iyaaa dedenyaa achuuu mayiilaaa camaaa nduttt hmm jangann laa cendiyii' teyusss
+      nduttt cedihh kayooo dedeee cendiyii' teyuss hmm, patahh hatiii nduttt dedee tamauu camaaa achuuu hmm, nduttt cudaa beyucahaa tauuuu buatt apaa yangg dedee mauu
+      hmm jangann laa beginii teyussss, jangann emocii' teyuss hmm dedee redd dayyy ichuuuu , atauu apaaa mungkinn pengaruhh ichuu cujaa jadii moddnya dedee tidaa ctabill?,
+      hmm jangann beginii teyuss yahh cayangg?, mayiii camaa ndutttt , tetapp cakapp yahh apaa maunyaa dedeee biarr nduttt uchakann, mungkinnn buatann ndutt inii
+      kuyangg camaaa dengann yanggg dedeee mauu, tapiii ndutt buattkann dedee inii declaa' projekk ndutt yangg banyakk, ndutt hayapp dedee hargaii dann cujaa
+      boyehh buatt moodd nyaaa dedeeee happy kembayiii, yoppyouu cooo muchhhh muachhhhhhhhhhhhhhhhhhhhhhh
+    </p>
+
+    <!-- 2 Foto Khusus Pasangan -->
+    <div class="gallery-section">
+      <div class="section-title">📸 Foto Spesial Kamu</div>
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="THIKA2.jpeg" alt="Foto Kamu 1" />
+        </div>
+        <div class="photo-card">
+          <img src="THIKA4.jpeg" alt="Foto Kamu 2" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Pemutar Video: Ganti "video.mp4" dengan file video kalian -->
+    <div class="video-box">
+      <div class="section-title">🎥 Video Spesial Buat Kamu</div>
+      <video controls poster="THIKA2.jpeg">
+        <source src="VIDEOTNOR.mp4" type="video/mp4" />
+        Browser kamu tidak mendukung pemutar video.
+      </video>
+    </div>
+
+
+    <!-- Pemutar Video -->
+    <div class="video-box">
+      <div class="section-title">🎥 Video Spesial Buat Kamu</div>
+      <video controls poster="THIKA4.jpeg">
+        <source src="VIDEOTNOR.mp4" type="video/mp4" />
+        Browser kamu tidak mendukung pemutar video.
+      </video>
+      <!-- Tambahan kata-kata di bawah video -->
+      <p class="video-caption">
+        cemogaa ceteyahh liatt videoo iniii dedee bicaa tenangg yahhhh, kayooo mauu deeeptalkk cepertii didayamm videoo ichuu acauu punn ceyitaa
+        atauu apaa punn ichuuu cakapp cejaa oceyyyy?, cengokk happyy kann kitaa kayoo jumpaa, ndutt hayapp dedee cetiaa menungguuu nduttt puyang
+        cetelahh ldrr tigaa tahunn.</p>
+    </div>
+
+        <!-- Pemutar Lagu Favorit Kami -->
+    <div class="music-player">
+      <div class="section-title">🎵 favv songg for tnorr</div>
+      <div class="song-card">
+        <img src="THIKA5.jpeg" alt="Cover Lagu" class="song-cover" />
+        <div class="song-details">
+          <div class="song-name">Anugerah Terindah</div>
+          <div class="song-artist">Admesh Kamaleng</div>
+        </div>
+      </div>
+      <audio controls loop>
+        <source src="ANDMESH - ANUGERAH TERINDAH (OFFICIAL MUSIC VIDEO).mp3" type="audio/mpeg" />
+        Browser kamu tidak mendukung pemutar audio.
+      </audio>
+    </div>
+
+
+
+    <!-- Kotak Chat + Tautan langsung ke WhatsApp -->
+    <div class="chat-box">
+      <div class="bubble">
+        nduttt hayapp dengann ndutt buatt beginiii dedee mauu ceyitaa' yagii camaa ndutttt yahh?
+      </div>
+      <!-- Ganti 60177352791 dengan nomor WhatsApp-mu -->
+      <a
+        class="chat-btn"
+        href="https://wa.me/60177352791?text=dedee%20cudaa%20cengokk%20kwebsitee%20buatann%20nduttt..."
+        target="_blank"
+      >
+        bayasss chattt nduttt
+      </a>
+    </div>
+
+    <div class="footer-note">forrr ikachuuu</div>
+  </div>
+</body>
+</html>
